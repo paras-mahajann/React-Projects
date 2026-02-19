@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "image": "https://plus.unsplash.com/premium_photo-1679547202671-f9dbbf466db4?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "AI Attendance System",
+    "description": "Face recognition based smart attendance system with real-time camera integration and database storage.",
+    "tags": [
+      "Python", "OpenCV", "Machine Learning", "Deep Learning", "Face Recognition",
+      "Computer Vision", "NumPy", "Pandas", "Flask", "MySQL",
+      "REST API", "Data Processing", "Automation", "AI", "Security"
+    ],
+    "repoLink": "https://github.com/username/ai-attendance-system",
+    "demoLink": "https://ai-attendance-demo.vercel.app"
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&w=800&q=80",
+    "title": "E-Commerce Web Application",
+    "description": "Scalable e-commerce platform with authentication, payments, admin dashboard and order management.",
+    "tags": [
+      "React", "Node.js", "Express.js", "MongoDB", "JWT",
+      "Stripe API", "REST API", "Redux", "Tailwind CSS", "Bootstrap",
+      "Cloud Deployment", "Docker", "Authentication", "Web Security", "UI/UX"
+    ],
+    "repoLink": "https://github.com/username/ecommerce-webapp",
+    "demoLink": "https://ecommerce-demo.netlify.app"
+  },
+  {
+    "id": 3,
+    "image": "https://media.istockphoto.com/id/1319844292/photo/drone-checking-mobile-network-tower.jpg?s=2048x2048&w=is&k=20&c=XdiFkiW8q9Gb2afAEDNwyKi3aYxOmvSlnPEBMBklY9U=",
+    "title": "Drone Surveillance System",
+    "description": "AI powered drone surveillance system for object detection, tracking and live video streaming.",
+    "tags": [
+      "Python", "YOLO", "OpenCV", "Computer Vision", "AI",
+      "Drone Technology", "IoT", "Real-time Streaming", "Edge Computing", "TensorFlow",
+      "Image Processing", "Embedded Systems", "GPS", "Networking", "Security"
+    ],
+    "repoLink": "https://github.com/username/drone-surveillance",
+    "demoLink": "https://drone-demo.vercel.app"
+  },
+  {
+    "id": 4,
+    "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80",
+    "title": "Personal Finance Management System",
+    "description": "Expense tracking and financial analytics web application with charts and reports.",
+    "tags": [
+      "Flask", "Python", "MySQL", "Chart.js", "Data Visualization",
+      "Finance", "Budgeting", "REST API", "Authentication", "Security",
+      "Bootstrap", "Responsive Design", "Cloud Hosting", "Analytics", "Reporting"
+    ],
+    "repoLink": "https://github.com/username/personal-finance-manager",
+    "demoLink": "https://finance-demo.netlify.app"
+  },
+  {
+    "id": 5,
+    "image": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=800&q=80",
+    "title": "Pentesting Toolkit",
+    "description": "Python based penetration testing toolkit for scanning, exploitation and vulnerability analysis.",
+    "tags": [
+      "Python", "Cyber Security", "Ethical Hacking", "Networking", "Nmap",
+      "Metasploit", "WiFi Attacks", "MITM", "Vulnerability Assessment", "Exploit Development",
+      "Linux", "Bash", "Automation", "Security Tools", "CLI"
+    ],
+    "repoLink": "https://github.com/username/pentesting-toolkit",
+    "demoLink": "https://pentest-demo.vercel.app"
+  },
+  {
+    "id": 6,
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=800&q=80",
+    "title": "Stock Market Prediction App",
+    "description": "AI powered stock analysis and prediction system with real-time market data.",
+    "tags": [
+      "Machine Learning", "Deep Learning", "Python", "TensorFlow", "Pandas",
+      "NumPy", "Stock Market", "Data Science", "APIs", "Time Series Analysis",
+      "React", "Visualization", "Cloud Deployment", "Finance", "Prediction Models"
+    ],
+    "repoLink": "https://github.com/username/stock-market-predictor",
+    "demoLink": null
+  }
+]
