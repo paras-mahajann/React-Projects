@@ -2,13 +2,13 @@ import React from 'react'
 import { Rnd } from 'react-rnd'
 import "./macWindows.scss"
 
-const MacWindows = ({children}) => {
+const MacWindows = ({children,width="40vw",height="60vh"}) => {
   return (
     <div>
       <Rnd
       default={{
-          width:"40vw",
-          height:"60vh",
+          width:width,
+          height:height,
           x:300,
           y:50
       }}

@@ -16,6 +16,8 @@ main{
     background-image: url(/mac-wallpaper.jpg);
     background-position: center;
     background-size:cover ;
+    position: relative;
+    overflow: hidden;
 }
 
 body{
