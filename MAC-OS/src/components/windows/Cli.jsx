@@ -3,7 +3,7 @@ import MacWindows from './MacWindows'
 import Terminal from 'react-console-emulator'
 import '/cli.scss'
 
-const Cli = () => {
+const Cli = ({windowName,setWindowState}) => {
 
   const projectDetails = {
     attendance: 'Advanced Attendance System using Face Recognition (OpenCV + ML). Separate subject-wise records and daily validation.',
@@ -135,7 +135,7 @@ Paras Mahajan Portfolio CLI
   ].join('\n')
 
   return (
-    <MacWindows>
+    <MacWindows windowName={windowName} setWindowState={setWindowState}>
       <div className="cli-window">
         <Terminal
           commands={commands}

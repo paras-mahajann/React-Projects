@@ -22,10 +22,10 @@ const GitCard = ({ data = { id, image, title, description, tags, repoLink, demoL
     </div>
 }
 
-const Github = () => {
+const Github = ({windowName,setWindowState}) => {
     return (
         <div>
-            <MacWindows>
+            <MacWindows windowName={windowName} setWindowState={setWindowState}>
                 <div className="cards">
                     {githubData.map((project) => {
                         return <GitCard data={project} />
